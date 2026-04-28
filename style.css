@@ -1,0 +1,24 @@
+/* Global dark theme and glass‑morphism */
+html,body{margin:0;padding:0;background:#0a0a0a;color:#e0e0e0;font-family:Arial,Helvetica,sans-serif;height:100%;}
+body{display:flex;justify-content:center;align-items:center;background-image:url('assets/gold-texture.jpg');background-size:cover;background-attachment:fixed;}
+.glass{background:rgba(255,255,255,0.08);border-radius:12px;padding:20px;backdrop-filter:blur(12px) saturate(180%);box-shadow:0 4px 30px rgba(0,0,0,0.5);border:1px solid rgba(255,255,255,0.12);max-width:800px;width:90%;}
+h1{color:#ffb400;text-align:center;}
+a{color:#ffb400;text-decoration:none;margin:0 10px;}
+nav a{display:inline-block;margin:10px;padding:8px 12px;border-radius:8px;transition:background 0.3s;}
+nav a:hover{background:rgba(255,255,255,0.1);}
+/* Form styling */
+form{display:flex;flex-direction:column;gap:10px;margin-top:20px;}
+input,button{border:none;padding:10px;border-radius:8px;background:rgba(255,255,255,0.12);color:#e0e0e0;}
+button{cursor:pointer;background:#ffb400;color:#0a0a0a;font-weight:bold;}
+button:hover{background:#e0a000;}
+/* Checkbox glass style */
+.glass-checkbox{appearance:none;width:20px;height:20px;border-radius:4px;background:rgba(255,255,255,0.12);border:2px solid #ffb400;position:relative;cursor:pointer;}
+.glass-checkbox:checked{background:#4caf50;}
+.glass-checkbox:checked::after{content:'✔';position:absolute;top:0;left:4px;color:white;font-size:14px;}
+/* Weekly grid */
+.table{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;}
+.table div{padding:8px;background:rgba(255,255,255,0.08);border-radius:6px;text-align:center;}
+/* Clock container */
+.clock-container{display:flex;flex-direction:column;align-items:center;}
+#clockCanvas{border-radius:50%;background:rgba(255,255,255,0.05);}
+#clockMessage{margin-top:10px;color:#ffb400;}

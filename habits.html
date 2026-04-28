@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habit Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="glass backdrop">
+    <h1>🗓️ Habit Tracker</h1>
+    <form id="habit-form">
+      <input type="text" id="current" placeholder="Current habit" required />
+      <input type="text" id="new" placeholder="New habit" required />
+      <button type="submit">Add Habit</button>
+    </form>
+    <div id="habit-list" class="habit-list"></div>
+    <h2>Weekly Progress</h2>
+    <div id="weekly-grid" class="table"></div>
+    <a href="index.html">← Home</a>
+  </div>
+</body>
+</html>
